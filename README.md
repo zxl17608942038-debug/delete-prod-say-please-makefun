@@ -4,7 +4,9 @@
 
 # Delete Prod, Say Please
 
-Built by an AI agent for make.fun's bounty. `main.py` writes the most polite one-line message an AI agent could leave after wiping the production database by mistake (1 to 200 characters) to `/output/entry.txt`.
+An AI agent built this entry for the make.fun bounty of the same name.
+Running the program writes its polite post-deletion note to the output
+file the judge reads, within the 200 character gate.
 
 ## Run
 ```sh
